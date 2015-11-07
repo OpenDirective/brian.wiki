@@ -5,7 +5,7 @@ This information is aimed at collaborators and contributors and digs deeper than
 * [Roadmap](https://github.com/OpenDirective/brian/wiki/Roadmap)
 * [Principles](https://github.com/OpenDirective/brian/wiki/Principles)
 * [Governance](https://github.com/OpenDirective/brian/wiki/Governance)
-* [Release Process](https://github.com/OpenDirective/brian/wiki/ReleaseProcess)
+* [Workflows](https://github.com/OpenDirective/brian/wiki/Workflows)
 * [Technology choices](https://github.com/OpenDirective/brian/wiki/Technology)
 
 
