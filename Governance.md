@@ -1,0 +1,1 @@
+We operate under a [meritocratic governance model](http://oss-watch.ac.uk/resources/meritocraticgovernancemodel) though we currently have single committer, @SteveALee
