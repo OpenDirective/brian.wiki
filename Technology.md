@@ -2,12 +2,14 @@ There are many, many technology choices available and new frameworks appear each
 
 So here's a starter list of technologies we like to use
 
-* GitHub and git
-* node.js x.x.x LTS + npm server 
-* Hapi - more complex than express but configuration based. 
-* altjs small flux implementation
+* git and GitHub using GitHub Flow
+* node.js 4.x.x LTS + npm server 
 * riotjs view rendering similar to React and supports client side. 
+* altjs small flux implementation
+* Hapi - more complex than express but configuration based. 
 * Database TBD - might be rethink
+* Unit Testing with tape.
+* Integration test TBD
 * Command line workflow using npm scripts and make or possibly webpack
 * Senecajs looks interesting for message structure
 
