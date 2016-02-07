@@ -11,9 +11,8 @@ There are many, many technology choices available and new frameworks appear each
 * Senecajs for packages / services
 * Database TBD - might be rethink
 
-## Workflows
+### Workflow 
 * npm scripts and possibly make
-* [GitHub Flow](https://guides.github.com/introduction/flow/) collaborative development
 * Tape for [Unit Testing](https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4#.h1ymibfse)
 * Integration test TBD
 * CI / CD TBD
@@ -23,4 +22,4 @@ There are many, many technology choices available and new frameworks appear each
 * GitHub for windows for GUI
 * Git for Windows for Bash shell on command line
 * ConEmu for terminal emulation
-* portable npm scripts - but can assume bash executables like rm
+* portable npm scripts - but can assume bash executables like `rm`
